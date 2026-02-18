@@ -113,7 +113,7 @@ const createWindow = () => {
   const menu = Menu.buildFromTemplate(template);
   Menu.setApplicationMenu(menu);
 
-  mainWindow.loadURL('https://mahabodhirsidentialschool.org/mrsgdf47b2f');
+  mainWindow.loadURL('https://mahabodhiresidentialschool.org/mrsgdf47b2f');
 
   // Open the DevTools.
   // mainWindow.webContents.openDevTools();
@@ -143,3 +143,6 @@ app.on('activate', () => {
 
 // In this file you can include the rest of your app's specific main process
 // code. You can also put them in separate files and import them here.
+
+// git tag v1.0.1 && git push origin main --tags
+// xattr -cr /path/to/application.app
