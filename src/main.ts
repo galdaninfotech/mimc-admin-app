@@ -113,7 +113,7 @@ const createWindow = () => {
   const menu = Menu.buildFromTemplate(template);
   Menu.setApplicationMenu(menu);
 
-  mainWindow.loadURL('https://mahabodhiladakh.org/admin');
+  mainWindow.loadURL('https://mahabodhirsidentialschool.org/mrsgdf47b2f');
 
   // Open the DevTools.
   // mainWindow.webContents.openDevTools();

@@ -1,7 +1,7 @@
 {
   "name": "mimc-admin-app",
   "productName": "mimc-admin-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MIMC Admin Application",
   "main": ".vite/build/main.js",
   "private": true,
