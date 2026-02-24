@@ -1,8 +1,8 @@
 {
-  "name": "mimc-admin-app",
-  "productName": "mimc-admin-app",
+  "name": "school-admin-app",
+  "productName": "school-admin-app",
   "version": "1.0.1",
-  "description": "MIMC Admin Application",
+  "description": "School Admin Application",
   "main": ".vite/build/main.js",
   "private": true,
   "scripts": {

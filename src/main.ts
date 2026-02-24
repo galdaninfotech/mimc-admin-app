@@ -96,18 +96,7 @@ const createWindow = () => {
           : [{ role: 'close' }]),
       ],
     },
-    {
-      role: 'help',
-      submenu: [
-        {
-          label: 'Learn More',
-          click: async () => {
-            const { shell } = require('electron');
-            await shell.openExternal('https://electronjs.org');
-          },
-        },
-      ],
-    },
+
   ];
 
   const menu = Menu.buildFromTemplate(template);
@@ -145,4 +134,4 @@ app.on('activate', () => {
 // code. You can also put them in separate files and import them here.
 
 // git tag v1.0.1 && git push origin main --tags
-// xattr -cr /path/to/application.app
+// xattr -cr ~/Desktop/school-admin-app.app
